@@ -1,0 +1,43 @@
+.clip {
+    clip-path: polygon(100% 0, 0 100%, 100% 100%);
+    background-color: white;
+    height: 24px;
+    width: 24px;
+    position: relative;
+    top: 1px;
+    z-index: 1;
+    align-self: flex-end;
+}
+.menuList {
+    width: min(100%, 327px);
+    height: 329px;
+    align-self: flex-end;
+    padding: 2.5rem 0;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+}
+.link {
+    text-align: center;
+    color: var(--grey550);
+}
+.contactBtn {
+    text-transform: uppercase;
+    color: var(--grey950);
+    background-color: var(--yellow500);
+    border-radius: 28px;
+    width: 140px;
+    height: 56px;
+    border: none;
+    align-self: center;
+    text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+    .menuList {
+        width: 688px;
+        height: 305px;
+    }
+}

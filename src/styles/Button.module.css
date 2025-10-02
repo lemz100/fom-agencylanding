@@ -1,0 +1,38 @@
+.btnYellow, .btnRed {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    background: transparent;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--grey950);
+    z-index: 0;
+    width: 137px;
+    text-transform: uppercase;
+    opacity: 0.75;
+    border: none;
+    cursor: pointer;
+}
+
+.btnYellow::after {
+    background-color: var(--yellow500);
+}
+.btnRed::after {
+    background-color: var(--red400);
+}
+
+.btnYellow::after, .btnRed::after {
+    border-radius: 28px;
+    border: none;
+    content: "";
+    position: absolute;
+    bottom: 2px;
+    width: 100%;
+    z-index: -1;
+    height: 10px;
+}
+
+.btnYellow:active, .btnRed:active {
+    opacity: 1;
+}

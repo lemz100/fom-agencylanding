@@ -1,3 +1,318 @@
+@font-face {
+    font-family: Fraunces Black;
+    src: url(./assets/fonts/Fraunces_72pt-Black.ttf);
+}
+@font-face {
+    font-family: Barlow SemiBold;
+    src: url(./assets/fonts/Barlow-SemiBold.ttf);
+}
+
+:root {
+ --green800: #24554A;
+ --green600: #3E7467;
+ --green500: #458D7E;
+ --green300: #90D4CA;
+ --grey950: #24303E;
+ --grey600: #5B636D;
+ --grey550: #808397;
+ --grey400: #A7AAAD;
+ --blue950: #052C3B;
+ --blue800: #19536C;
+ --red400: #FE7766;
+ --yellow500: #FAD400;
+}
+
+.tp1 {
+    font-family: Fraunces Black;
+    font-size: 56px;
+    line-height: 125%;
+    letter-spacing: 9px;
+}
+.tp2 {
+    font-family: Fraunces Black;
+    font-size: 42px;
+    line-height: 125%;
+    letter-spacing: 6px;
+}
+.tp3 {
+    font-family: Fraunces Black;
+    font-size: 40px;
+    line-height: 125%;
+    letter-spacing: 0px;
+}
+.tp4 {
+    font-family: Fraunces Black;
+    font-size: 32px;
+    line-height: 125%;
+    letter-spacing: 0px;
+}
+.tp5 {
+    font-family: Fraunces Black;
+    font-size: 28px;
+    line-height: 125%;
+    letter-spacing: 0px;
+}
+.tp6 {
+    font-family: Fraunces Black;
+    font-size: 20px;
+    line-height: 125%;
+    letter-spacing: 4px;
+}
+.tp7 {
+    font-family: Fraunces Black;
+    font-size: 18px;
+    line-height: 125%;
+    letter-spacing: 0px;
+}
+.tp8 {
+    font-family: Fraunces Black;
+    font-size: 15px;
+    line-height: 165%;
+    letter-spacing: 1px;
+}
+.tp9 {
+    font-family: Barlow SemiBold;
+    font-size: 20px;
+    line-height: 125%;
+    letter-spacing: 0px;
+}
+.tp10 {
+    font-family: Barlow SemiBold;
+    font-size: 18px;
+    line-height: 165%;
+    letter-spacing: 0px;
+}
+.tp11 {
+    font-family: Barlow SemiBold;
+    font-size: 16px;
+    line-height: 170%;
+    letter-spacing: 0px;
+}
+.tp12 {
+    font-family: Barlow SemiBold;
+    font-size: 14px;
+    line-height: 180%;
+    letter-spacing: 0px;
+}
+
+.menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    inset: 0;
+    margin-top: 1.875rem;
+}
+.menu.visible {
+    display: flex;
+}
+
 #root {
-  
+    display: flex;
+    flex-direction: column;
+}
+
+/** Clamp function for height to transition into the 768px tablet screen gradually*/
+.cont1 {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 1.5rem;
+    position: relative;
+    height: clamp(538px, calc(538px + (800 - 538) * ((100vw - 320px) / (768 - 320))), 800px);
+    
+}
+.cont1 picture img {
+    height: 100%; /** Height resizes based on container height */
+    position: absolute;
+    object-fit: cover;
+    inset: 0;
+    width: 100%;
+    z-index: -1;
+}
+.cont1 .content {
+    display: flex;
+    height: 365px;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    justify-content: space-between;
+}
+.cont1 .main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 261px;
+    text-align: center;
+    justify-content: space-between;
+    color: white;
+    text-transform: uppercase;
+}
+.cont1 .main .title {
+    max-width: 15ch;
+}
+
+.cont2, .cont3 {
+    display: flex;
+    flex-direction: column;
+}
+
+.cont2 picture img, .cont3 picture img {
+    height: clamp(312px, calc(312px + (600 - 312) * ((100vw - 320px) / (768 - 320))), 600px);
+    object-fit: cover;
+    width: 100%;
+}
+.cont2 .text-container, .cont3 .text-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 437px;
+}
+.cont2 .content, .cont3 .content {
+    width: clamp(327px, calc(327px + (451 - 327) * ((100vw - 320px) / (768 - 320))), 451px);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
+    align-items: center;
+}
+.cont2 .title {
+    max-width: 15ch;
+}
+.cont2 .title, .cont3 .title {
+    color: var(--grey950);
+}
+.cont2 .desc, .cont3 .desc {
+    color: var(--grey550); 
+}
+
+.cont4, .cont5 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 3.5rem 0;
+    position: relative;
+    height: 600px;
+}
+
+.cont4 picture img, .cont5 picture img {
+    height: 600px;
+    object-fit: cover;
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    width: 100%;
+}
+
+.cont4 .content, .cont5 .content {
+    width: 339px;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+    text-align: center;
+}
+.cont4 .title, .cont5 .title {
+    color: var(--green800);
+}
+.cont4 .desc, .cont5 .desc {
+    color: var(--green600);
+}
+
+.testimonials-cont {
+    display: flex;
+    flex-direction: column;
+    height: 1257px;
+    align-items: center;
+    justify-content: center;
+    gap: 3.5rem;
+    margin: 3.5rem 0;
+}
+.testimonials-cont .content {
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+}
+.testimonials-cont .heading {
+    color: var(--grey400);
+    text-transform: uppercase;
+}
+
+.img-grid {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+}
+.img-grid picture img {
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    object-fit: cover;
+}
+@media screen and (min-width: 768px) {
+    .cont1 {
+        padding: 2.5rem 3rem;
+    }
+    .cont1 .content {
+        height: 465px;
+    }
+    .cont2 .text-container, .cont3 .text-container {
+        height: 417px;
+    }
+    .cont1 .main {
+        height: 320px;
+    }
+}
+
+
+@media screen and (min-width: 1024px) {
+    .menu, .menu.visible {
+        display: none;
+    }
+    .cont1 {
+        padding: 2rem 2.5rem;
+    }
+    .cont1 .content {
+        height: 425px;
+    }
+    .cont2, .cont3 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .cont2 picture {
+        order: 1;
+    }
+    .cont2 .text-container, .cont3 .text-container {
+        height: 100%;
+        width: 100%;
+    }
+    .cont2 .content, .cont3 .content {
+        align-items: flex-start;
+    }
+    .cont2 .content .title, .cont3 .content .title {
+        align-self: center;
+    }
+    .cont2 .content .desc, .cont3 .content .desc {
+        text-align: left;
+    }
+    .service-sec {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .testimonials-cont {
+        height: 777px;
+        gap: 5rem;
+    }
+    .testimonials-cont .content {
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+    }
+    .img-grid {
+        display: flex;
+        flex-direction: row;
+    }
+    .img-grid picture img {
+        object-fit: cover;
+        min-height: 447px;
+    }
+
 }

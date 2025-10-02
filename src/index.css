@@ -15,7 +15,6 @@
 
 img {
   display: block;
-  max-inline-size: 100%;
 }
 
 html, body {
@@ -24,5 +23,6 @@ html, body {
 
 body {
   min-width: 320px;
+  display: flex;
 }
 

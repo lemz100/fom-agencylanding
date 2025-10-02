@@ -1,0 +1,40 @@
+.testimonialCard {
+    display: flex;
+    flex-direction: column;
+    width: clamp(330px, calc(330px + (600 - 330) * ((100vw - 320px) / (768 - 320))), 600px);
+    text-align: center;
+    gap: 4.5rem;
+}
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3.625rem;
+}
+.content img {
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+    border-radius: 100px;
+}
+.authorInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+.testimonial {
+    color: var(--grey600);
+}
+.author {
+    color: var(--grey950);
+}
+.role {
+    color: var(--grey400);
+}
+
+@media screen and (min-width: 1024px) {
+    .testimonialCard {
+        width: clamp(300px, calc(300px + (350 - 300) * ((100vw - 1024px) / (1440 - 1024))), 350px);
+    }
+}
